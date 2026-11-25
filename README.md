@@ -1,9 +1,12 @@
-# swirl_website
-website for swirl
-# if youre reading this u prob know how to run it
-# also theres a github pages for it
+# KareemDB website
 
-## License
+website for Kareemdb
 
-All Rights Reserved (ARR). Copyright (c) 2026 Pavan Nemani.
-This project is not open source; see [LICENSE](LICENSE) for what you may and may not do.
+the website: https://kdb-mix.github.io/swirl_website
+
+___
+# How to run it
+
+Download the .zip source code directly from github, and run index.html
+
+___

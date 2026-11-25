@@ -9,6 +9,11 @@ body{
     background-color: rgb(0, 52, 52);
     color: whitesmoke;
     font-size: larger;
+    margin: 0;
+    padding: 0;
+}
+a{
+    color: whitesmoke;
 }
 
 .button_trick {
@@ -26,7 +31,7 @@ color: rgb(1, 59, 59);
 footer {
     background-color: rgb(0, 70, 70);
     color: rgb(255,255,255);
-    padding-top: 10px;
+    padding: 30px;
     text-align: center;
     font-family:'Courier New', Courier, monospace;
 }
